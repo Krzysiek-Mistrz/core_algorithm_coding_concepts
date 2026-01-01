@@ -1,9 +1,14 @@
-﻿namespace CoreConcepts
+using CoreConcepts;
+using System;
+
+namespace MyProjectNamespace
 {
-    public class Program
+    class Program
     {
-        public static void Main(string[] args) {
-            Console.Write(CoreConcepts::TwoPointers.two_sum(new int[]{1, 2, 3, 4, 5}, 5));
+        static void Main(string[] args)
+        {
+            Concept1 concept1 = new Concept1();
+            // Further code goes here
         }
-    } 
+    }
 }
