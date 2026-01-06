@@ -1,8 +1,5 @@
-namespace Coreconcepts
+namespace CoreConcepts
 {
-    /// <summary>
-    /// Binary tree class
-    /// </summary>
     public class BinaryTree
     {
         public int Value { get; set; }
@@ -11,9 +8,9 @@ namespace Coreconcepts
 
         public BinaryTree(int value)
         {
-            Value = value;
-            Left = null;
-            Right = null;
+            this.Value = value;
+            this.Left = null;
+            this.Right = null;
         }
     }
 }
