@@ -8,10 +8,8 @@ namespace MyProjectNamespace
         static void Main(string[] args)
         {
             // Example for BFS
-            BinaryTree bfsRoot = new BinaryTree(); // Assuming BinaryTree is defined somewhere in CoreConcepts namespace
+            BinaryTree bfsRoot = new BinaryTree();
             Bfs.Bfs(bfsRoot);
-
-            // Example for DFS
             Dfs.Dfs(bfsRoot);
 
             // Example for Overlapping Intervals
@@ -26,7 +24,7 @@ namespace MyProjectNamespace
             // Example for Sliding Window
             int[] nums = new int[] { 1, 3, -1, -3, 5, 3, 6, 7 };
             int k = 3;
-            int maxSumSubarray = SlidingWindow.max_sum_subarray(nums, k);
+            int maxSumSubarray = SlidingWindow.MaxSumSubarray(nums, k);
             Console.WriteLine("\nMax Sum Subarray of size " + k + ": " + maxSumSubarray);
 
             // Example for Top K Elements

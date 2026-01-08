@@ -8,7 +8,7 @@ namespace CoreConcepts
         /// <param name="nums"></param>
         /// <param name="k"></param>
         /// <returns>Max sum of subarray withing the array</returns>
-        public static int max_sum_subarray(int[] nums, int k)
+        public static int MaxSumSubarray(int[] nums, int k)
         {
             int windowed_sum = 0;
             int max_sum = 0;
