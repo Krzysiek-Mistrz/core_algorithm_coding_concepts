@@ -1,4 +1,4 @@
-using CoreConcepts; // Dodajemy aby móc korzystać z BinaryTree
+using CoreConcepts;
 
 namespace CoreConcepts
 {
